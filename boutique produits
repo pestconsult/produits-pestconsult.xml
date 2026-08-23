@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Catalogue produits PestConsult — généré pour usage chatbot (Tidio)
+  Source : https://www.pestconsult.fr/category/all-products
+  Devise : EUR
+-->
+<catalogue nom="PestConsult" url_boutique="https://www.pestconsult.fr/category/all-products">
+
+  <produit id="mosquitorex">
+    <nom>Mosquitorex</nom>
+    <prix devise="EUR">44.90</prix>
+    <url>https://www.pestconsult.fr/product-page/mosquitorex</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>moustiques</cible></cibles>
+  </produit>
+
+  <produit id="recharge-plaques-pondoirs">
+    <nom>Recharge 10 plaques adhésives pour pièges pondoirs</nom>
+    <prix devise="EUR">12.00</prix>
+    <url>https://www.pestconsult.fr/product-page/recharge-10-plaques-adhésives-pour-pièges-pondoirs</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>moustiques</cible></cibles>
+  </produit>
+
+  <produit id="pack-punaises-de-lit">
+    <nom>Pack Solution Punaises de Lit</nom>
+    <prix devise="EUR">59.00</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-punaises-de-lit</url>
+    <categorie>Insectes</categorie>
+    <type>pack solution</type>
+    <cibles><cible>punaises de lit</cible></cibles>
+  </produit>
+
+  <produit id="pack-fourmis-premium">
+    <nom>Pack Solution Fourmis Premium</nom>
+    <prix devise="EUR">99.00</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-fourmis-premium</url>
+    <categorie>Insectes</categorie>
+    <type>pack solution</type>
+    <gamme>premium</gamme>
+    <cibles><cible>fourmis</cible></cibles>
+  </produit>
+
+  <produit id="pack-fourmis-standard">
+    <nom>Pack Solution Fourmis Standard</nom>
+    <prix devise="EUR">50.00</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-fourmis-standard</url>
+    <categorie>Insectes</categorie>
+    <type>pack solution</type>
+    <gamme>standard</gamme>
+    <cibles><cible>fourmis</cible></cibles>
+  </produit>
+
+  <produit id="pack-moustiques">
+    <nom>Pack Solution Moustiques</nom>
+    <prix devise="EUR">135.00</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-moustiques</url>
+    <categorie>Insectes</categorie>
+    <type>pack solution</type>
+    <cibles><cible>moustiques</cible></cibles>
+    <tags><tag>100% Végétal</tag></tags>
+  </produit>
+
+  <produit id="pack-blattes-premium">
+    <nom>Pack Solution Blattes Premium</nom>
+    <prix devise="EUR">95.00</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-blattes-premium</url>
+    <categorie>Insectes</categorie>
+    <type>pack solution</type>
+    <gamme>premium</gamme>
+    <cibles><cible>blattes</cible><cible>cafards</cible></cibles>
+  </produit>
+
+  <produit id="pack-blattes-standard">
+    <nom>Pack Solution Blattes Standard</nom>
+    <prix devise="EUR">49.00</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-blattes-standard</url>
+    <categorie>Insectes</categorie>
+    <type>pack solution</type>
+    <gamme>standard</gamme>
+    <cibles><cible>blattes</cible><cible>cafards</cible></cibles>
+  </produit>
+
+  <produit id="poste-rotech-rats-killgerm">
+    <nom>Poste d'appâtage coral anti-rongeurs</nom>
+    <prix devise="EUR">4.90</prix>
+    <url>https://www.pestconsult.fr/product-page/poste-rotech-rats-killgerm</url>
+    <categorie>Rongeurs</categorie>
+    <cibles><cible>rats</cible><cible>souris</cible></cibles>
+  </produit>
+
+  <produit id="barriere-anti-rongeurs-armosa">
+    <nom>Barrière anti-rongeurs 200g (Armosa)</nom>
+    <prix devise="EUR">14.90</prix>
+    <url>https://www.pestconsult.fr/product-page/barrière-anti-rongeurs-200g-armosa</url>
+    <categorie>Rongeurs</categorie>
+    <cibles><cible>rats</cible><cible>souris</cible></cibles>
+  </produit>
+
+  <produit id="pack-rongeurs">
+    <nom>Pack Solution Rongeurs</nom>
+    <prix devise="EUR">59.90</prix>
+    <url>https://www.pestconsult.fr/product-page/pack-solution-rongeurs</url>
+    <categorie>Rongeurs</categorie>
+    <type>pack solution</type>
+    <cibles><cible>rats</cible><cible>souris</cible></cibles>
+  </produit>
+
+  <produit id="lot-pieges-pondoir-moustiques">
+    <nom>Lot de 2 pièges pondoir à moustiques + 10 plaques adhésives</nom>
+    <prix devise="EUR">59.00</prix>
+    <url>https://www.pestconsult.fr/product-page/lot-de-2-pièges-pondoir-à-moustiques-10-plaques-adhésives</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>moustiques</cible></cibles>
+    <tags><tag>100% Végétal</tag></tags>
+  </produit>
+
+  <produit id="aerosol-terre-diatomee-biocinov">
+    <nom>Aérosol Terre de Diatomée (Biocinov)</nom>
+    <prix devise="EUR">14.90</prix>
+    <url>https://www.pestconsult.fr/product-page/aérosol-terre-de-diatomée-biocinov</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>insectes rampants</cible><cible>blattes</cible><cible>punaises de lit</cible></cibles>
+  </produit>
+
+  <produit id="lot-pieges-collants-hoy-hoy">
+    <nom>Lot de 5 pièges collants blattes Hoy Hoy Trap-a-roach</nom>
+    <prix devise="EUR">9.90</prix>
+    <url>https://www.pestconsult.fr/product-page/lot-de-5-pièges-collants-hoy-hoy-trap-armosa</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>blattes</cible><cible>cafards</cible></cibles>
+  </produit>
+
+  <produit id="aerosol-freezer">
+    <nom>Aérosol Freezer</nom>
+    <prix devise="EUR">13.90</prix>
+    <url>https://www.pestconsult.fr/product-page/aérosol-freezer</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>guêpes</cible><cible>frelons</cible><cible>insectes volants</cible></cibles>
+  </produit>
+
+  <produit id="capsinov-bidon-5l">
+    <nom>Capsinov, bidon 5L</nom>
+    <prix devise="EUR">59.00</prix>
+    <url>https://www.pestconsult.fr/product-page/capsinov-bidon-5l</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>insectes rampants</cible></cibles>
+    <tags><tag>100% naturel</tag></tags>
+  </produit>
+
+  <produit id="effect-ultimum-pro-100ml">
+    <nom>Effect Ultimum Pro 100ml</nom>
+    <prix devise="EUR">16.90</prix>
+    <url>https://www.pestconsult.fr/product-page/effect-ultimum-pro-100ml</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>insectes rampants</cible></cibles>
+  </produit>
+
+  <produit id="outcast-stations-fourmis-x3">
+    <nom>Outcast Stations Fourmis x3</nom>
+    <prix devise="EUR">12.90</prix>
+    <url>https://www.pestconsult.fr/product-page/outcast-stations-fourmis-x3</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>fourmis</cible></cibles>
+  </produit>
+
+  <produit id="seringue-gel-cafards-clac">
+    <nom>Seringue gel cafards Clac</nom>
+    <prix devise="EUR">9.90</prix>
+    <url>https://www.pestconsult.fr/product-page/seringue-gel-cafards-clac</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>blattes</cible><cible>cafards</cible></cibles>
+  </produit>
+
+  <produit id="seringue-gel-fourmis-clac">
+    <nom>Seringue gel fourmis Clac</nom>
+    <prix devise="EUR">8.90</prix>
+    <url>https://www.pestconsult.fr/product-page/seringue-gel-fourmis-clac</url>
+    <categorie>Insectes</categorie>
+    <cibles><cible>fourmis</cible></cibles>
+  </produit>
+
+  <produit id="etui-strong-pasta-25">
+    <nom>Etui 150 gr strong pasta 25</nom>
+    <prix devise="EUR">6.90</prix>
+    <url>https://www.pestconsult.fr/product-page/etui-150-gr-strong-pasta-25</url>
+    <categorie>Rongeurs</categorie>
+    <cibles><cible>rats</cible><cible>souris</cible></cibles>
+  </produit>
+
+  <produit id="nichoir-chouette-hulotte">
+    <nom>Nichoir à chouette hulotte</nom>
+    <prix devise="EUR">89.00</prix>
+    <url>https://www.pestconsult.fr/product-page/nichoir-à-chouette-hulotte</url>
+    <categorie>Nichoirs</categorie>
+    <cibles><cible>lutte écologique rongeurs (prédateur naturel)</cible></cibles>
+  </produit>
+
+  <produit id="nichoir-faucon-crecerelle">
+    <nom>Nichoir à faucon crécerelle</nom>
+    <prix devise="EUR">109.00</prix>
+    <url>https://www.pestconsult.fr/product-page/nichoir-à-faucon-crécerelle</url>
+    <categorie>Nichoirs</categorie>
+    <cibles><cible>lutte écologique rongeurs (prédateur naturel)</cible></cibles>
+  </produit>
+
+  <produit id="nichoir-chauve-souris">
+    <nom>Nichoir à chauve-souris</nom>
+    <prix devise="EUR">45.00</prix>
+    <url>https://www.pestconsult.fr/product-page/nichoir-à-chauve-souris</url>
+    <categorie>Nichoirs</categorie>
+    <cibles><cible>lutte écologique insectes volants (prédateur naturel)</cible></cibles>
+  </produit>
+
+  <produit id="nichoir-mesange">
+    <nom>Nichoir à mésange</nom>
+    <prix devise="EUR">45.00</prix>
+    <url>https://www.pestconsult.fr/product-page/nichoir-à-mésange</url>
+    <categorie>Nichoirs</categorie>
+    <cibles><cible>lutte écologique insectes/chenilles (prédateur naturel)</cible></cibles>
+  </produit>
+
+</catalogue>
